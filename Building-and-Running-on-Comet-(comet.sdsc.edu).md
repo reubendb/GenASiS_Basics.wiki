@@ -38,6 +38,7 @@ These are the steps to build and run GenASiS Basics Examples on [Comet Supercomp
     #SBATCH --export=ALL
     #SBATCH -t 10:00
 
+    # Run job with 4 MPI tasks on 1 node
     ibrun -v ./RiemannProblem_Comet_Intel nCells=128,128 Dimensionality=2D \
     FinishTime=0.2
     ```
