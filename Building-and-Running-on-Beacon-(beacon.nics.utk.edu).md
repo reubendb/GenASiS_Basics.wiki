@@ -9,7 +9,7 @@ These are the steps to build and run GenASiS Basics Examples on [Beacon cluster 
     INCLUDE_SILO = ${SILO_INC}
     LIBRARY_SILO = ${SILO_LIB} -lsilo 
     ```
-3. Set the environment to use the correct makefile: `export GENASIS_MACHINE=Comet_Intel`
+3. Set the environment to use the correct makefile: `export GENASIS_MACHINE=Linux_Intel`
 
 4. Load the Silo modulefile: `module load silo/4.9.1`
 
