@@ -33,3 +33,15 @@ These are the steps to build and run GenASiS Basics Examples on [Beacon cluster 
     FinishTime=0.25
     ```
 7. Submit the job with the following command: `qsub RiemannProblem.pbs` 
+
+## Visualizing Results with VisIt
+
+1. Download VisIt 2.10.2 for your operation system at [VisIt website](https://wci.llnl.gov/simulation/computer-codes/visit/executables)
+
+2. During installation, select "NICS network" for the installed profile
+
+3. From VisIt select `Options --> Host profiles`, select `Darter` then click `Copy Host`. Name the new host `Beacon` and change the `Remote host name: beacon.nics.utk.edu` and `Path to VisIt Installation: /sw/beacon/visit`
+
+4. Click on `Launch Profiles` tab, then `Parallel` tab, then un-check `Launch parallel engine`. Hit `Apply`.
+
+5. From the menu, click `Options --> Save Settings`
