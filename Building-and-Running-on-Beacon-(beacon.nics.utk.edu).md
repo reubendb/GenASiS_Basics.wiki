@@ -34,7 +34,9 @@ These are the steps to build and run GenASiS Basics Examples on [Beacon cluster 
     ```
 7. Submit the job with the following command: `qsub RiemannProblem.pbs` 
 
-## Visualizing Results with VisIt
+## Setting up Beacon Profile with VisIt for Visualizing Results
+
+Before you can use VisIt to visualize the results, you need to set up profile for Beacon:
 
 1. Download VisIt 2.10.2 for your operation system at [VisIt website](https://wci.llnl.gov/simulation/computer-codes/visit/executables)
 
