@@ -25,6 +25,7 @@ These are the steps to build and run GenASiS Basics Examples on [Beacon cluster 
     #PBS -l nodes=1,walltime=10:00
     #PBS -N RiemannProblem
     #PBS -j eo
+    #PBS -A UT-NTNLEDU
 
     cd $PBS_O_WORKDIR
 
